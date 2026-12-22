@@ -148,3 +148,21 @@
   text-align:center;color:#526f86;font-size:11px;font-weight:800;letter-spacing:.025em;pointer-events:none
 }
 }
+
+/* Mobile UX development: readable controls and clear visual hierarchy. */
+@media(max-width:760px){
+  .mobile-exercise-entry,.mobile-exercise-coach,.fitness-progress-card.is-expanded .activity-chart-block{border:1px solid #dce6ed!important;border-radius:20px!important;box-shadow:0 5px 20px rgba(6,35,61,.06)!important}
+  .mobile-exercise-coach .coach-suggestion p,.activity-expanded-detail .coach-rec p{display:block!important;-webkit-line-clamp:unset!important;overflow:visible!important;font-size:14px!important;line-height:1.5!important}
+  .mobile-exercise-set-row input{height:46px!important;font-variant-numeric:tabular-nums}
+  .set-remove{height:46px!important}
+  .mock-add-set,.mobile-exercise-coach details summary{min-height:44px!important}
+  .mobile-exercise-actions button{min-height:52px!important;border-radius:14px!important}
+  .mobile-tool-row,.mobile-quick-row,.mobile-health-tools button,.mobile-fitness-quickstart button{min-height:48px!important}
+  .activity-expanded-detail .activity-detail-heading{flex-wrap:wrap!important;gap:4px 12px}
+  .activity-expanded-detail .activity-detail-heading:after{font-size:12px!important}
+  .activity-expanded-detail tr{padding-block:14px!important}
+  .activity-expanded-detail td:nth-child(n+4){font-size:12px!important}
+  .dashboard-local-range{display:flex;flex-wrap:wrap;gap:6px}
+  .dashboard-local-range .range{min-height:44px;padding:8px 12px;font-size:13px}
+  .v47-mobile-dashboard button:focus-visible,.mobile-exercise-entry input:focus-visible,.mobile-exercise-actions button:focus-visible{outline:3px solid #0b8da2;outline-offset:2px}
+}
